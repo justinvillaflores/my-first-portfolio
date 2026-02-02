@@ -77,8 +77,8 @@ footer:hover {
     color: #fff;
     text-decoration: none;
     padding: 5px 20px;
-    transition: all 0.3s ease; /* Smooth transition for hover effect */
-    border-radius: 10px; /* Rounded corners for menu items */
+    transition: all 0.3s ease;
+    border-radius: 10px; 
 }
 
 .nav-list a:hover {
@@ -323,8 +323,8 @@ hr {
 
 .hobby-item img {
     width: 100%;
-    aspect-ratio: 1/1; /* Keeps images square */
-    object-fit: cover; /* Ensures the images cover the area */
+    aspect-ratio: 1/1; 
+    object-fit: cover; 
 }
 
 
@@ -473,4 +473,40 @@ hr {
 
 html {
     scroll-behavior: smooth;
+}
+
+@media screen and (max-width: 600px) {
+    .section-box-img {
+        flex: 0 0 100%;
+    }
+
+    .form-container {
+        max-width: 100%;
+    }
+
+    .form-container form .form-input-container input[type=text],
+    .form-container form .form-input-container input[type=email] {
+        width: 100%;
+    }
+
+    .form-container form .form-input-container {
+        padding: 100px;
+    }
+
+    .projects-list {
+        gap: 5px;
+    }
+
+    #portfolio {
+        margin-top: 30%;
+    }
+
+    #about .section-box p {
+        width: 100%;
+    }
+
+    .section-content-2 {
+        flex-direction: column;
+    }
+    
 }
